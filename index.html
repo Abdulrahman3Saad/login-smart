@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login</title>
+
+        <!-- Style Bootstrap -->
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <!-- Main Style -->
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body>
+        <section class="login">
+            <div
+                class="container vh-100 d-flex justify-content-center align-items-start"
+            >
+                <div
+                    class="form mt-5 p-5 w-75 text-center d-flex flex-column gap-3"
+                >
+                    <h1 class="text-info">Smart Login System</h1>
+                    <form id="login" action="post" class="d-flex flex-column gap-3 text-light">
+                        <div class="email">
+                            <input
+                                class="form-control"
+                                id="userEmail"
+                                type="email"
+                                name="uEmail"
+                                placeholder="Enter your email"
+                            />
+                            <label class="d-none" for="userEmail">Email</label>
+                        </div>
+                        <div class="password">
+                            <input
+                                class="form-control"
+                                id="userPassword"
+                                type="password"
+                                name="uPassword"
+                                placeholder="Enter your password"
+                                autocomplete
+                            />
+                            <label for="userPasssword" class="d-none"
+                                >Password</label
+                            >
+                        </div>
+                        <p id="exists" class="text-danger d-none">
+                            "incorrect email or password"
+                        </p>
+                        <div class="btn-form mt-3">
+                            <button class="btn btn-outline-info w-100">
+                                Login
+                            </button>
+                        </div>
+                        <p>
+                            Don’t have an account?<a
+                                href="signup.html"
+                                class="text-decoration-none"
+                            >
+                                Sign Up</a
+                            >
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Link JS -->
+        <script src="js/index.js"></script>
+    </body>
+</html>

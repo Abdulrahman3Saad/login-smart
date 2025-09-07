@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>signup</title>
+
+        <!-- Style Bootstrap -->
+        <link rel="stylesheet" href="css/bootstrap.min.css" />
+        <!-- Main Style  -->
+        <link rel="stylesheet" href="css/main.css" />
+    </head>
+    <body>
+        <section class="signup">
+            <div
+                class="container vh-100 d-flex justify-content-center align-items-start"
+            >
+                <div
+                    class="form mt-5 p-5 w-75 text-center d-flex flex-column gap-3"
+                >
+                    <h1 class="text-info">Smart Login System</h1>
+                    <form
+                        action="post"
+                        class="d-flex flex-column gap-3 text-light"
+                    >
+                        <div class="name">
+                            <input
+                                class="form-control"
+                                id="userName"
+                                type="text"
+                                name="uEmail"
+                                placeholder="Enter your name"
+                            />
+                            <label class="d-none" for="userName">Email</label>
+
+                            <div
+                                class="alert alert-info d-none mb-1 p-2 msgRuleName"
+                                role="alert"
+                            >
+                                "Please enter a valid name (4–20 characters,
+                                with only one space allowed between words)."
+                            </div>
+                        </div>
+                        <div class="email">
+                            <input
+                                class="form-control"
+                                id="userEmail"
+                                type="email"
+                                name="uEmail"
+                                placeholder="Enter your email"
+                            />
+                            <label class="d-none" for="userEmail">Email</label>
+                            <div
+                                class="alert alert-info d-none mb-1 p-2 msgRuleEmail"
+                                role="alert"
+                            >
+                                "Please enter a valid email address in the
+                                format: example@domain.com "
+                            </div>
+                        </div>
+                        <div class="password">
+                            <input
+                                class="form-control"
+                                id="userPassword"
+                                type="password"
+                                name="uPassword"
+                                placeholder="Enter your password"
+                                autocomplete=""
+                            />
+                            <label for="userPasssword" class="d-none"
+                                >Password</label
+                            >
+
+
+                            <div
+                                class="alert alert-info mb-1 d-none p-2 msgRulePassword"
+                                role="alert"
+                            >
+                                "Invalid password. It must be at least 8 characters long and include uppercase, lowercase, and a number."
+                            </div>
+                        </div>
+                        <p id="exists" class="text-danger d-none">
+                            "Invalid data"
+                        </p>
+                        <div class="btn-form mt-3">
+                            <button
+                                type="submit"
+                                id="signUp"
+                                class="btn btn-outline-info w-100"
+                            >
+                                Sign Up
+                            </button>
+                        </div>
+                        <p>
+                            Don’t have an account?<a
+                                href="index.html"
+                                class="text-decoration-none"
+                            >
+                                Signin</a
+                            >
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Link Java Script -->
+        <script src="js/index.js"></script>
+    </body>
+</html>
